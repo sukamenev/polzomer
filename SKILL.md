@@ -47,23 +47,37 @@ draft in the working directory (ask if ambiguous).
 
 | Command (and aliases) | Mode | Modifies file? |
 |---|---|---|
-| `polzomer [file]` / `polzomer score [file]` | **Score (`Q` 0..10).** Compute reading time `m`, score all criteria, and output a compact scorecard + core reader takeaway + concrete items to cut. | No |
-| `polzomer review [file]` | **Author Review.** Full `score` + concrete section/line recommendations to raise `Q`. If the draft is formatted for Habr (or Russian tech blog header) and lacks a `Хабы:` list at the top, warn that the hubs list is missing. | No |
-| `polzomer tune [file]` / `polzomer fix [file]` | **Improve Draft.** Sharpen structure, cut water, AI filler, decorative low-density tables, and unexamined config ballast while preserving the author's voice, facts, numbers, quotes, and working code. Report `Q` *before → after*. | Yes (back up first if user rules require backups) |
-| `polzomer habr [file]` | **Habr Pre-Flight Check.** Load [references/habr_hubs.md](./references/habr_hubs.md). Check Habr header (`Название:`, `Хабы:`, `Аннотация:`), cover image, `#`/`##` section hierarchy, and TOC on long drafts; score `N` and `P` at the specialist bar of `[★]` hubs; apply Profiled-Hub Mismatch penalty if needed; suggest optimal hubs. | No |
+| `polzomer [file]` / `polzomer score [file]` | **Score (`Q/10`).** Compute reading time and `Q` internally, then present a clean, author-friendly report starting with bold **`Q/10`**, human-readable strengths/weak spots (no raw letter dump), core reader takeaway, and concrete cuts. | No |
+| `polzomer review [file]` | **Author Review.** Full author-friendly assessment + concrete section/line recommendations to raise `Q`. If the draft is formatted for Habr and lacks `Хабы:` at the top, warn that the hubs list is missing. | No |
+| `polzomer tune [file]` / `polzomer fix [file]` | **Improve Draft.** Sharpen structure, cut water, AI filler, decorative low-density tables, and unexamined config ballast while preserving the author's voice, facts, numbers, quotes, and working code. Report **`Q/10` before → after**. | Yes (back up first if user rules require backups) |
+| `polzomer habr [file]` | **Habr Pre-Flight Check.** Load [references/habr_hubs.md](./references/habr_hubs.md). Check Habr header (`Название:`, `Хабы:`, `Аннотация:`), cover image, `#`/`##` section hierarchy, links, and `<anchor>` TOC on long drafts; score novelty and reader shift at the specialist bar of `[★]` hubs; apply Profiled-Hub Mismatch penalty if needed; suggest optimal hubs. | No |
 | `polzomer hubs [file]` | **Pick Habr Hubs.** Load [references/habr_hubs.md](./references/habr_hubs.md) and select **1 to 5** genuinely matching hubs (fewer than 5 if fewer truly fit — never pad!). Show `[★]` status and output a ready-to-paste `Хабы:` header line. | No |
-| `polzomer tune_habr [file]` / `polzomer tune habr [file]` / `polzomer fix_habr [file]` | **Improve Draft for Habr.** Run `tune` with Habr formatting & `[★]`-hub standards: ensure `Название:`, insert 1–5 matching `Хабы:` if missing, auto-generate `Аннотация:` (with a subtle hook) if missing, warn if cover image is missing, normalize `#`/`##` heading levels, and auto-generate an `<anchor>` Table of Contents for long articles. | Yes (back up first if user rules require backups) |
-| `polzomer compare <old> <new>` | **Compare Revisions.** Score both versions side-by-side and verify that cutting bloat did not remove essential caveats, reproducible details, numbers, or author voice. | No |
+| `polzomer tune_habr [file]` / `polzomer tune habr [file]` / `polzomer fix_habr [file]` | **Improve Draft for Habr.** Run `tune` with Habr formatting & `[★]`-hub standards: ensure `Название:`, insert 1–5 matching `Хабы:` if missing, auto-generate `Аннотация:` (with a subtle hook) if missing, warn if cover image is missing, normalize `#`/`##` heading levels, clean links, and auto-generate a nested numbered `<anchor>` Table of Contents for long articles. | Yes (back up first if user rules require backups) |
+| `polzomer compare <old> <new>` | **Compare Revisions.** Compare both versions in plain human terms (`Q/10` before → after) and verify that cutting bloat did not remove essential caveats, reproducible details, numbers, or author voice. | No |
 
 ---
 
-## Core Utility Formula (`Q`, 0 to 10)
+## Author-Friendly Output Format (Mandatory)
+
+Authors do **not** want a cryptic wall of single-letter variables (`A = 8, F = 9, N = +7, T = 7, P = 8, E = 8, W = 10%, J = 0, H = 1`). Compute the formula internally, and present the report for a human writer:
+
+1. **First line — bold overall score:** e.g., **`7,6 / 10`** (or **`7.6 / 10`** in English; in `habr` mode, if a profiled-hub mismatch penalty applies, show both: **`6,2 / 10`** for current Habr hubs, **`7,2 / 10`** base utility).
+2. **Core takeaway (1–2 sentences):** what the target reader actually gains after reading and how long it takes to read (plus how many minutes of bloat can be saved, if any).
+3. **Weak spots & how to raise the score (main focus):** list the 2–5 criteria holding the draft back using **plain human-readable names** in the reply language (e.g. *Обоснованность*, *Новизна*, *Вода и повторы*, *Эргономика*, *Подбор хабов* / *Evidence & rigor*, *Novelty*, *Wasted reading time*, *Ergonomics*), with concrete line/section pointers and exact fixes. Do not pad the output with verbose praise for criteria that are already fine.
+4. **Strengths (1–2 concise bullets):** what already works well and must be preserved when editing.
+5. **Warnings (when applicable):** missing cover image, missing `Хабы:` / `Название:` / `Аннотация:`, missing TOC on long drafts, `Needs verification` / `Требует проверки` tag for brand-new single-case findings, or bad links.
+
+*(Only show the raw single-letter formula variables `A, F, N, T, P, E, W, J, H, V, C` if the user explicitly asks to see the math breakdown.)*
+
+---
+
+## Internal Scoring Model (`Q`, 0 to 10)
 
 Estimate reading time `m` in minutes: use an explicit value if given; otherwise
-count prose + code words (excluding hidden metadata) at **180 words/min**
-(minimum `1` min).
+count prose + code words (excluding hidden metadata and raw URLs) at **180
+words/min** (minimum `1` min).
 
-### 1. Six Content & Ergonomics Scores (integers; `0..10` except `N` in `−10..+10`)
+### 1. Six Content & Ergonomics Dimensions (integers; `0..10` except `N` in `−10..+10`)
 
 - **`A` — Problem Urgency (`0..10`):** How acute or relevant the problem is for
   its target reader (`9–10` when a wrong decision is costly or urgent). Narrow
@@ -101,8 +115,9 @@ count prose + code words (excluding hidden metadata) at **180 words/min**
 - **`E` — Semantic & Visual Ergonomics for Human Readers (`0..10`):** Articles
   are written for human brains, not machine parsers. Evaluate cognitive
   digestibility, logical flow, defining concepts before using them (no blind
-  forward-references), and copy-pasteable commands/code. Penalize **both**
-  extremes:
+  forward-references), self-contained reproducible examples (prefer short
+  inline examples over boilerplate scripts requiring manual file prep), clean
+  links, and copy-pasteable commands/code. Penalize **both** extremes:
   1. Unstructured walls of text, impenetrable raw dumps/formal derivations
      without human-level explanation, or code/commands trapped in screenshots.
   2. AI pseudo-formatting: dozens of low-density decorative tables/lists and
@@ -130,7 +145,7 @@ count prose + code words (excluding hidden metadata) at **180 words/min**
   `1` keeps attention alive; `2` helps grasp or remember an engineering insight.
   Zero bonus for borrowed stock memes.
 
-### 3. Calculation
+### 3. Internal Formula
 
 ```text
 V = m * W / 100
@@ -142,12 +157,32 @@ Round `Q` to one decimal place (`0.05` rounds up).
 
 ---
 
+## Link & Attribution Rules (All Modes)
+
+- **Natural descriptive anchors:** attach hyperlinks to meaningful nouns or
+  work titles in prose (e.g., `[Конституции СССР 1977 года](url)`,
+  `[original paper](url)`), never bare URLs or empty anchors (*"here"*,
+  *"link"*, *«тут»*, *«ссылка»*).
+- **Clean canonical URLs:** flag and strip tracking/wrapper noise such as
+  `/amp/`, `utm_*`, or referral parameters.
+- **People and works:** when citing an expert or author, link their name with a
+  brief relevant credential, and link the mentioned paper/book separately. Do
+  not repeat the exact same names and bios in prose right above a table that
+  lists them again.
+- **No fabricated URLs:** never invent links; preserve existing valid links in
+  `tune` / `tune_habr`.
+- **Habr blog policy:** prefer primary sources, official docs, personal Habr
+  blogs, or the author's own blog; avoid linking to competing corporate blogs
+  on Habr when a neutral/primary source exists.
+
+---
+
 ## Habr-Specific Rules (`habr`, `hubs`, `tune_habr`, and Habr drafts in `review`)
 
 Only read [references/habr_hubs.md](./references/habr_hubs.md) when executing a
 Habr mode (`habr`, `hubs`, `tune_habr`) or when `review` detects a Habr draft.
 
-1. **Header, Cover Image, Heading Hierarchy & TOC (`habr`, `review`, `tune_habr`):**
+1. **Header, Cover Image, Heading Hierarchy & `<anchor>` TOC:**
    - Expected Habr draft header at the top of the file:
      ```markdown
      Название: Заголовок статьи
@@ -161,13 +196,14 @@ Habr mode (`habr`, `hubs`, `tune_habr`) or when `review` detects a Habr draft.
      ![Описание иллюстрации](https://habrastorage.org/...)
      ```
    - **Title (`Название:`):** warn in `habr`/`review` if `Название:` is missing;
-     in `tune_habr`, add `Название: <Title>` at the top (lifting a leading
-     document-title heading if present, or drafting an accurate title).
+     in `tune_habr`, add `Название: <Title>` at the top.
    - **Hubs (`Хабы:`):** warn in `review` and `habr` if `Хабы:` is missing. In
      `hubs` and `tune_habr`, pick **1 to 5** hubs from
      [references/habr_hubs.md](./references/habr_hubs.md) that genuinely fit the
      article's topic (**fewer than 5 if fewer truly fit** — never pad) and in
-     `tune_habr` insert `Хабы:` if missing.
+     `tune_habr` insert `Хабы:` if missing. Make sure at least one `[★]`
+     profiled hub is included when the draft has genuine specialist/technical
+     substance.
    - **Annotation (`Аннотация:`):** warn in `habr`/`review` if missing. In
      `tune_habr`, **auto-generate `Аннотация:` if missing**: summarize the core
      practical meaning in 2–3 tight sentences with a subtle intrigue/hook that
@@ -176,38 +212,52 @@ Habr mode (`habr`, `hubs`, `tune_habr`) or when `review` detects a Habr draft.
      `------------------`. If there is no attention-grabbing cover image
      (`![alt](...)`), or if its URL is still a placeholder (e.g. `URL_ОБЛОЖКИ`),
      **always emit a visible warning to the author** that the cover image is
-     missing/placeholder. (In `tune_habr`, do not invent an external image URL;
-     keep or insert a descriptive `![...](URL_ОБЛОЖКИ)` placeholder if absent
-     and remind the author to upload the image.)
+     missing/placeholder. (In `tune_habr`, never invent an image URL.)
    - **Section heading levels (`#` vs `##`):** on Habr, the article title lives
      in `Название:`, so top-level sections inside the body **must start with a
      single `#`** (`# Раздел`), and subsections with `##`, `###`, etc. Flag
      violations in `habr`/`review` and normalize heading levels in `tune_habr`.
    - **Table of Contents for long articles (`<anchor>`):** for long articles
-     (e.g., `m >= 12` minutes or `>= 5` top-level `#` sections), warn in `habr`
-     if a Table of Contents is missing, and in `tune_habr` auto-generate a Table
-     of Contents using Habr `<anchor>...</anchor>` tags linked via `[Title](#id)`.
+     (`m >= 12` minutes or `>= 5` top-level `#` sections), warn in `habr` if a
+     Table of Contents is missing, and in `tune_habr` auto-generate it using a
+     **nested numbered Markdown list** with Markdown links to Habr `<anchor>`
+     tags placed right above each heading:
+     ```markdown
+     **Оглавление**
+
+     1. [Название раздела](#r1)
+        1. [Название подраздела](#r1_1)
+        2. [Другой подраздел](#r1_2)
+     2. [Второй раздел](#r2)
+     ```
+     And in the article body:
+     ```markdown
+     <anchor>r1</anchor>
+     # Название раздела
+
+     <anchor>r1_1</anchor>
+     ## Название подраздела
+     ```
 2. **Profiled (`[★]`) Hub Bar & Mismatch Penalty (for Authors):**
    - Hubs marked `[★]` in `references/habr_hubs.md` are Habr's profiled
      technical hubs (shown with `*` in Habr's UI; required for Habr's Author
      Incentive Program / ППА).
-   - Score `N` and `P` strictly through the eyes of **practicing specialists in
-     the claimed `[★]` hubs**.
+   - Evaluate novelty and reader shift strictly through the eyes of **practicing
+     specialists in the claimed `[★]` hubs**.
    - **Profiled-Hub Mismatch Penalty (`−1.0` to `−3.0` subtracted from `Q` into
      `Q_habr`):** apply if the draft claims `[★]` technical hubs while offering
      only general IT musings, Wikipedia-level truism compilations, product PR,
      or routine install logs without engineering meat (code, architecture,
-     isolated benchmarks, reproducible root-cause analysis). Explain to the
-     author **how to add the missing technical substance** OR **which
-     non-profiled `[ ]` hubs to switch to** so they don't get downvoted for hub
-     abuse.
-3. **Habr Formatting Hygiene (`E` & `J`):**
+     isolated benchmarks, reproducible root-cause analysis), or if a `[★]` hub
+     is padded onto the header despite barely being covered. Explain to the
+     author **how to add the missing technical substance** OR **which hubs to
+     switch to** so they don't get downvoted for hub abuse.
+3. **Habr Formatting Hygiene:**
    - Bulky logs, prompts, and long reference listings belong inside
      `<spoiler title="…">…</spoiler>`.
    - ASCII diagrams, directory trees, and code must use fenced code blocks.
-   - Avoid linking to other companies' corporate blogs on Habr when neutral or
-     personal-blog primary sources exist; flag intrusive top-of-article Telegram
-     channel promos.
+   - Flag intrusive top-of-article Telegram channel promos and scattered bold
+     words inside prose paragraphs.
 
 ---
 
@@ -224,5 +274,5 @@ When editing a draft:
    where *only the author* can clarify which config parameter mattered).
 4. Fix forward-references by introducing concepts at first use or adding an
    explicit pointer (*"see below"*).
-5. Output a concise diff summary and **`Q` before → `Q` after** (plus minutes
-   saved `V`).
+5. Output a concise diff summary and **`Q/10` before → after** (plus minutes
+   saved).
