@@ -1,0 +1,447 @@
+# Habr Hubs Catalog (439 hubs, with `*` profiled markers)
+
+Sorted by subscriber count on Habr (snapshot: 2026-12-22, `habr.com/kek/v2/hubs/`).
+- `[★]` marks **profiled technical hubs** (shown with an asterisk `*` in Habr's post editor; eligible for Habr's Author Incentive Program / ППА; require genuine technical/specialist substance).
+- `[ ]` marks **non-profiled / general / off-topic hubs**.
+- When writing the `Хабы:` header line in an article, output **1 to 5** hubs (fewer than 5 if fewer genuinely match — never pad with tangentially related hubs) in exact format without the `[★]` prefix:
+  `Хабы: [Название 1](https://habr.com/ru/hubs/<alias1>/) · [Название 2](https://habr.com/ru/hubs/<alias2>/)`
+
+- `[★]` [Веб-разработка](https://habr.com/ru/hubs/webdev/) — Делаем веб лучше
+- `[★]` [Информационная безопасность](https://habr.com/ru/hubs/infosecurity/) — Защита данных
+- `[★]` [Настройка Linux](https://habr.com/ru/hubs/linux/) — Вечный кайф
+- `[★]` [Android](https://habr.com/ru/hubs/android_dev/) — Пишем под самую популярную мобильную ОС
+- `[ ]` [Гаджеты](https://habr.com/ru/hubs/gadgets/) — Смартфоны, планшеты, ноутбуки и вот это всё
+- `[ ]` [Компьютерное железо](https://habr.com/ru/hubs/hardware/) — Мать, видюха, память, звук и вот это всё
+- `[ ]` [Робототехника](https://habr.com/ru/hubs/robot/) — Роботы, роботы, роботы
+- `[ ]` [Смартфоны](https://habr.com/ru/hubs/smartphones/) — Умные телефоны, фаблеты, мобильники
+- `[ ]` [IT-компании](https://habr.com/ru/hubs/itcompanies/) — Компании из индустрии №1
+- `[ ]` [DIY или Сделай сам](https://habr.com/ru/hubs/DIY/) — Для тех, у кого руки растут из нужного места
+- `[★]` [Программирование](https://habr.com/ru/hubs/programming/) — Искусство создания компьютерных программ
+- `[★]` [Веб-дизайн](https://habr.com/ru/hubs/web_design/) — Дизайн спасет мир
+- `[ ]` [Google Chrome](https://habr.com/ru/hubs/google_chrome/) — Браузер от Gooogle
+- `[★]` [Алгоритмы](https://habr.com/ru/hubs/algorithms/) — Все об алгоритмах
+- `[★]` [Python](https://habr.com/ru/hubs/python/) — Высокоуровневый язык программирования
+- `[★]` [Высоконагруженные системы](https://habr.com/ru/hubs/hi/) — Методы получения высокой производительности систем
+- `[★]` [Отладка](https://habr.com/ru/hubs/debug/) — Поиск и устранение ошибок в коде
+- `[★]` [Разработка мобильных приложений](https://habr.com/ru/hubs/mobile_dev/) — Android, iOS, Windows Phone и прочие
+- `[★]` [Java](https://habr.com/ru/hubs/java/) — Объектно-ориентированный язык программирования
+- `[★]` [IT-стандарты](https://habr.com/ru/hubs/itstandarts/) — Стандарты в информационных технологиях
+- `[★]` [Серверная оптимизация](https://habr.com/ru/hubs/server_side_optimization/) — Разгружаем сервер
+- `[★]` [Интерфейсы](https://habr.com/ru/hubs/ui/) — То, что помогает ориентироваться
+- `[★]` [SQL](https://habr.com/ru/hubs/sql/) — Формальный непроцедурный язык программирования
+- `[★]` [JavaScript](https://habr.com/ru/hubs/javascript/) — Прототипно-ориентированный язык программирования
+- `[★]` [C#](https://habr.com/ru/hubs/csharp/) — Объектно-ориентированный язык программирования
+- `[★]` [PHP](https://habr.com/ru/hubs/php/) — Скриптовый язык общего назначения
+- `[★]` [Качество кода](https://habr.com/ru/hubs/complete_code/) — Как Макконнелл завещал
+- `[ ]` [Софт](https://habr.com/ru/hubs/soft/) — Программное обеспечение
+- `[ ]` [Браузеры](https://habr.com/ru/hubs/browsers/) — Веб-обозреватели
+- `[★]` [HTML](https://habr.com/ru/hubs/html5/) — Стандартный язык разметки web-страниц
+- `[ ]` [Планшеты](https://habr.com/ru/hubs/tablets/) — Большие гаджеты для любых дел
+- `[★]` [CSS](https://habr.com/ru/hubs/css/) — Каскадные таблицы стилей
+- `[ ]` [Дизайн](https://habr.com/ru/hubs/design/) — Дизайн спасёт мир
+- `[★]` [Ruby](https://habr.com/ru/hubs/ruby/) — Динамический высокоуровневый язык программирования
+- `[ ]` [Firefox](https://habr.com/ru/hubs/firefox/) — Свободный браузер на движке Gecko
+- `[ ]` [Научно-популярное](https://habr.com/ru/hubs/popular_science/) — IT в науке и наука в IT
+- `[★]` [Django](https://habr.com/ru/hubs/django/) — Фреймворк для веб-приложений на Python
+- `[★]` [IT-инфраструктура](https://habr.com/ru/hubs/it-infrastructure/) — Инфоцентры + базы данных + системы связи
+- `[★]` [Perl](https://habr.com/ru/hubs/perl/) — Высокоуровневый интерпретируемый динамический язык
+- `[★]` [Клиентская оптимизация](https://habr.com/ru/hubs/client_side_optimization/) — Делаем сайты удобнее и приятнее
+- `[★]` [Ruby on Rails](https://habr.com/ru/hubs/ror/) — Фреймворк, написанный на Ruby
+- `[ ]` [Safari](https://habr.com/ru/hubs/safari/) — Браузер, разработанный корпорацией Apple
+- `[★]` [Kohana](https://habr.com/ru/hubs/kohanaphp/) — PHP5 веб-фреймворк с открытым кодом
+- `[★]` [CakePHP](https://habr.com/ru/hubs/cakephp/) — Программный каркас для создания веб-приложений
+- `[ ]` [Internet Explorer](https://habr.com/ru/hubs/ie/) — Браузер Microsoft и разработка под него
+- `[ ]` [Старое железо](https://habr.com/ru/hubs/antikvariat/) — Как это было, когда мы были молоды
+- `[★]` [Сетевые технологии](https://habr.com/ru/hubs/network_technologies/) — От Ethernet до IPv6
+- `[ ]` [История IT](https://habr.com/ru/hubs/history/) — Занимательные истории из прошлого
+- `[ ]` [Энергия и элементы питания](https://habr.com/ru/hubs/energy/) — Чтобы лампочка горела
+- `[★]` [Windows](https://habr.com/ru/hubs/win_dev/) — Разработка под операционные системы от Microsoft
+- `[ ]` [Сетевое оборудование](https://habr.com/ru/hubs/network_hardware/) — Чтобы работала компьютерная сеть
+- `[★]` [Базы данных](https://habr.com/ru/hubs/db_admins/) — Все об администрировании БД
+- `[★]` [iOS](https://habr.com/ru/hubs/ios_dev/) — Мобильная ОС компании Apple
+- `[★]` [C++](https://habr.com/ru/hubs/cpp/) — Типизированный язык программирования
+- `[★]` [3D-графика](https://habr.com/ru/hubs/3d_graphics/) — It&#039;s time to render!
+- `[★]` [Криптография](https://habr.com/ru/hubs/crypto/) — Шифрование и криптоанализ
+- `[ ]` [AR и VR](https://habr.com/ru/hubs/arvr/) — Дополненная (AR) и виртуальная (VR) реальность
+- `[★]` [Delphi](https://habr.com/ru/hubs/delphi/) — Объектно-ориентированный язык программирования
+- `[★]` [Управление медиа](https://habr.com/ru/hubs/media_management/) — Средства массовой коммуникации
+- `[★]` [Системное администрирование](https://habr.com/ru/hubs/sys_admin/) — Лишь бы юзер был доволен
+- `[★]` [Анализ и проектирование систем](https://habr.com/ru/hubs/analysis_design/) — Анализируй и проектируй
+- `[ ]` [Периферия](https://habr.com/ru/hubs/Peripheral/) — Всё, что вставляется в разные порты ПК
+- `[★]` [Работа с видео](https://habr.com/ru/hubs/video/) — Все о создании и обработке видео
+- `[★]` [Антивирусная защита](https://habr.com/ru/hubs/virus/) — Защита компьютерных систем от вредоносного ПО
+- `[ ]` [Законодательство в IT](https://habr.com/ru/hubs/business-laws/) — Следим за тем, как регулируют IT-индустрию
+- `[ ]` [Нанотехнологии](https://habr.com/ru/hubs/nano/) — Технология манипуляции объектами
+- `[ ]` [Инфографика](https://habr.com/ru/hubs/infographics/) — Визуализация данных
+- `[ ]` [Расширения для браузеров](https://habr.com/ru/hubs/browser_extensions/) — Экстеншены и плагины
+- `[★]` [.NET](https://habr.com/ru/hubs/net/) — Хаб со знаниями про .NET
+- `[ ]` [Видеотехника](https://habr.com/ru/hubs/video_tech/) — Видеотехника, обработка видео, видео технологии
+- `[ ]` [Статистика в IT](https://habr.com/ru/hubs/statistics/) — Статистика, исследования, тенденции
+- `[ ]` [Космонавтика](https://habr.com/ru/hubs/space/) — Всё о космосе и его захвате
+- `[★]` [Облачные вычисления](https://habr.com/ru/hubs/cloud_computing/) — Концепция общего доступа к ресурсам
+- `[ ]` [Социальные сети](https://habr.com/ru/hubs/social_networks/) — Виртуальная жизнь
+- `[★]` [Серверное администрирование](https://habr.com/ru/hubs/s_admin/) — Установка, настройка, обслуживание
+- `[ ]` [Спам и антиспам](https://habr.com/ru/hubs/spam/) — Боремся с непрошеными рассылками
+- `[★]` [Usability](https://habr.com/ru/hubs/usability/) — Удобство использования
+- `[★]` [Разработка игр](https://habr.com/ru/hubs/gamedev/) — Разработка игр
+- `[★]` [Hadoop](https://habr.com/ru/hubs/Hadoop/) — Фреймворк для распределённых приложений
+- `[★]` [Data Mining](https://habr.com/ru/hubs/data_mining/) — Глубинный анализ данных
+- `[★]` [C](https://habr.com/ru/hubs/c/) — Типизированный язык программирования
+- `[★]` [Типографика](https://habr.com/ru/hubs/typography/) — Играем с шрифтами
+- `[★]` [Visual Studio](https://habr.com/ru/hubs/vs/) — Основной инструмент разработчика на платформе .NET
+- `[★]` [Angular](https://habr.com/ru/hubs/angular/) — JavaScript-фреймворк
+- `[★]` [Виртуализация](https://habr.com/ru/hubs/virtualization/) — Виртуализируем машины, ресурсы, приложения
+- `[★]` [Big Data](https://habr.com/ru/hubs/bigdata/) — Большие данные и всё о них
+- `[★]` [Objective C](https://habr.com/ru/hubs/objectivec/) — Компилируемый объектно-ориентированный язык
+- `[ ]` [Хостинг](https://habr.com/ru/hubs/hosting/) — Виртуальный, Dedicated, Colocation
+- `[★]` [Векторная графика](https://habr.com/ru/hubs/vector_graphics/) — SVG и компания
+- `[★]` [Иконки](https://habr.com/ru/hubs/iconoskaz/) — Размер имеет значение
+- `[★]` [Аналитика мобильных приложений](https://habr.com/ru/hubs/mobileanalytics/) — Анализ поведения пользователей
+- `[★]` [Node.JS](https://habr.com/ru/hubs/nodejs/) — Среда для запуска JavaScript-приложений
+- `[ ]` [Чулан](https://habr.com/ru/hubs/closet/) — Всякая всячина
+- `[★]` [Беспроводные технологии](https://habr.com/ru/hubs/wireless/) — WiFi, Bluetooth и все такое
+- `[★]` [Meteor.JS](https://habr.com/ru/hubs/meteorjs/) — Веб-платформа на языке JavaScript
+- `[ ]` [Искусственный интеллект](https://habr.com/ru/hubs/artificial_intelligence/) — AI, ANN и иные формы искусственного разума
+- `[★]` [ReactJS](https://habr.com/ru/hubs/reactjs/) — JavaScript-библиотека для создания интерфейсов
+- `[★]` [Хранение данных](https://habr.com/ru/hubs/dwh/) — Что имеем, то храним
+- `[★]` [Стандарты связи](https://habr.com/ru/hubs/network_standarts/) — 3G, 4G, LTE, Wi-Fi, Bluetooth и так далее
+- `[★]` [Визуализация данных](https://habr.com/ru/hubs/data_visualization/) — Облекаем данные в красивую оболочку
+- `[★]` [Дизайн мобильных приложений](https://habr.com/ru/hubs/apps_design/) — Приложения для iOS, Android, Windows Phone
+- `[★]` [Flask](https://habr.com/ru/hubs/flask/) — Микрофреймворк для создания сайтов на базе Python
+- `[ ]` [Физика](https://habr.com/ru/hubs/physics/) — Наука об окружающем нас мире
+- `[★]` [Open source](https://habr.com/ru/hubs/open_source/) — Открытое программное обеспечение
+- `[★]` [TypeScript](https://habr.com/ru/hubs/typescript/) — Cтрого типизированная надстройка для JavaScript
+- `[★]` [Accessibility](https://habr.com/ru/hubs/accessibility/) — Помогаем людям с повышенными потребностями
+- `[ ]` [Интернет вещей](https://habr.com/ru/hubs/internet_of_things/) — Интеллектуальная экосистема
+- `[★]` [Tizen](https://habr.com/ru/hubs/tizen_dev/) — Пишем под открытую ОС Tizen
+- `[★]` [Машинное обучение](https://habr.com/ru/hubs/machine_learning/) — Основа искусственного интеллекта
+- `[ ]` [Habr](https://habr.com/ru/hubs/habr/) — Торт или не торт?
+- `[★]` [Монетизация мобильных приложений](https://habr.com/ru/hubs/mobile_monetization/) — Учимся монетизировать мобильные приложения
+- `[ ]` [Носимая электроника](https://habr.com/ru/hubs/wearable_electronics/) — Всё своё ношу на себе
+- `[ ]` [Краудсорсинг](https://habr.com/ru/hubs/crowdsourcing/) — Использование ресурсов толпы
+- `[★]` [Unity](https://habr.com/ru/hubs/unity/) — Инструмент разработки 2D/3D-игр
+- `[ ]` [Я пиарюсь](https://habr.com/ru/hubs/i_am_advertising/) — Каждый имеет право на пять минут славы
+- `[★]` [Microsoft Azure](https://habr.com/ru/hubs/azure/) — Облачная платформа Microsoft
+- `[ ]` [Карьера в IT-индустрии](https://habr.com/ru/hubs/career/) — Работать, работать и работать (в IT)
+- `[ ]` [Microsoft Edge](https://habr.com/ru/hubs/edge/) — Браузер от компании Microsoft
+- `[★]` [Git](https://habr.com/ru/hubs/git/) — Система управления версиями файлов
+- `[★]` [*nix](https://habr.com/ru/hubs/nix/) — Хаб про UNIX-подобные операционные системы
+- `[★]` [Тестирование IT-систем](https://habr.com/ru/hubs/it_testing/) — Тестируем все и вся
+- `[ ]` [Электроника для начинающих](https://habr.com/ru/hubs/easyelectronics/) — Arduino, DYI и как собрать Электроника
+- `[★]` [Swift](https://habr.com/ru/hubs/swift/) — Открытый объектно-ориентированный язык
+- `[★]` [Обработка изображений](https://habr.com/ru/hubs/image_processing/) — Работаем с фото и видео
+- `[★]` [I2P](https://habr.com/ru/hubs/i2p/) — Открытое ПО для организации зашифрованной сети
+- `[ ]` [Игры и игровые консоли](https://habr.com/ru/hubs/games/) — Камень, ножницы, бумага
+- `[★]` [Промышленное программирование](https://habr.com/ru/hubs/industrial_control_system/) — Все об АСУ ТП
+- `[★]` [Тестирование мобильных приложений](https://habr.com/ru/hubs/mobile_testing/) — Методы, советы, опыт
+- `[★]` [Arduino](https://habr.com/ru/hubs/arduino/) — Платформа для создания автоматики
+- `[★]` [ООП](https://habr.com/ru/hubs/oop/) — Объектно-ориентированное программирование
+- `[ ]` [Процессоры](https://habr.com/ru/hubs/cpu/) — Изучаем мозги вычислительных устройств
+- `[★]` [Ненормальное программирование](https://habr.com/ru/hubs/crazydev/) — Извращения с кодом
+- `[ ]` [Занимательные задачки](https://habr.com/ru/hubs/zadachki/) — Разминаем мозги
+- `[★]` [PostgreSQL](https://habr.com/ru/hubs/postgresql/) — Свободная объектно-реляционная СУБД
+- `[★]` [macOS](https://habr.com/ru/hubs/osx_dev/) — Настольная ОС компании Apple
+- `[ ]` [Ноутбуки](https://habr.com/ru/hubs/notebooks/) — Лэптопы, ноутбуки и всё, что с ними связано
+- `[★]` [Проектирование и рефакторинг](https://habr.com/ru/hubs/refactoring/) — Реорганизация кода
+- `[★]` [Платежные системы](https://habr.com/ru/hubs/pay_system/) — Отправляем деньги через Сеть
+- `[★]` [Программирование микроконтроллеров](https://habr.com/ru/hubs/controllers/) — Учимся программировать микроконтроллеры
+- `[★]` [Веб-аналитика](https://habr.com/ru/hubs/weban/) — Измерение, сбор, анализ и представление информации
+- `[★]` [Управление проектами](https://habr.com/ru/hubs/pm/) — Как заставить всё работать
+- `[ ]` [Будущее здесь](https://habr.com/ru/hubs/futurenow/) — Оно буквально в дверь стучится
+- `[★]` [Облачные сервисы](https://habr.com/ru/hubs/cloud_services/) — SaaS, облака и как в них живётся данным
+- `[★]` [Windows Phone](https://habr.com/ru/hubs/wp_dev/) — Мобильная ОС компании Microsoft
+- `[★]` [MySQL](https://habr.com/ru/hubs/mysql/) — Свободная реляционная СУБД
+- `[ ]` [Транспорт](https://habr.com/ru/hubs/transport/) — Ездит или летает?
+- `[★]` [Системное программирование](https://habr.com/ru/hubs/system_programming/) — Обеспечение работы прикладного ПО
+- `[★]` [Патентование](https://habr.com/ru/hubs/patents/) — Всё про патенты и сам процесс патентования
+- `[★]` [Мессенджеры](https://habr.com/ru/hubs/instant_messaging/) — Системы обмена сообщениями
+- `[ ]` [Астрономия](https://habr.com/ru/hubs/astronomy/) — Естественная наука о Вселенной
+- `[★]` [SCADA](https://habr.com/ru/hubs/scada/) — Программный пакет для сбора данных и управления
+- `[★]` [Регулярные выражения](https://habr.com/ru/hubs/regex/) — Формальный язык поиска
+- `[★]` [Системы управления версиями](https://habr.com/ru/hubs/cvs/) — GIT, SVN и иже с ними
+- `[ ]` [Биотехнологии](https://habr.com/ru/hubs/biotech/) — Использование живых организмов для решения задач
+- `[★]` [Математика](https://habr.com/ru/hubs/maths/) — Царица всех наук
+- `[ ]` [Звук](https://habr.com/ru/hubs/sound/) — Это «ж-ж-ж» неспроста
+- `[ ]` [Фототехника](https://habr.com/ru/hubs/photo/) — Фиксация мгновений
+- `[★]` [Nginx](https://habr.com/ru/hubs/nginx/) — Веб-сервер и почтовый прокси-сервер
+- `[ ]` [Накопители](https://habr.com/ru/hubs/storages/) — Записать, сохранить и передать потомкам
+- `[★]` [GPGPU](https://habr.com/ru/hubs/gpgpu/) — Технология Nvidia для реализации алгоритмов
+- `[★]` [Linux](https://habr.com/ru/hubs/linux_dev/) — Пишем под *nix
+- `[ ]` [Видеокарты](https://habr.com/ru/hubs/videocards/) — Графические адаптеры
+- `[ ]` [Урбанизм](https://habr.com/ru/hubs/urban/) — Как устроены города
+- `[ ]` [Финансы в IT](https://habr.com/ru/hubs/finance/) — О сложных финансовых материях
+- `[★]` [Восстановление данных](https://habr.com/ru/hubs/data_recovery/) — Резервное копирование и восстановление данных
+- `[★]` [Поисковые технологии](https://habr.com/ru/hubs/search_technologies/) — От AltaVista до Яндекса
+- `[★]` [Оболочки](https://habr.com/ru/hubs/shells/) — Шелл и компания
+- `[ ]` [Киберпанк](https://habr.com/ru/hubs/cyberpunk/) — Жанр научной фантастики
+- `[★]` [Компиляторы](https://habr.com/ru/hubs/compilers/) — Из исходного кода в машинный
+- `[★]` [Графические оболочки](https://habr.com/ru/hubs/desktop_environment/) — KDE и все такое
+- `[ ]` [Мониторы и ТВ](https://habr.com/ru/hubs/displays/) — Вся электронная жизнь перед глазами
+- `[ ]` [Говнокод](https://habr.com/ru/hubs/code_wtf/) — Код, за который должно быть стыдно
+- `[★]` [jQuery](https://habr.com/ru/hubs/jquery/) — Популярная библиотека JavaScript
+- `[ ]` [Opera](https://habr.com/ru/hubs/opera/) — Веб-браузер и пакет прикладных программ
+- `[★]` [Assembler](https://habr.com/ru/hubs/assembler/) — Язык программирования низкого уровня
+- `[ ]` [Биографии гиков](https://habr.com/ru/hubs/it_biography/) — Истории жизни замечательных людей
+- `[★]` [Go](https://habr.com/ru/hubs/go/) — Компилируемый, многопоточный язык программирования
+- `[ ]` [Настольные компьютеры](https://habr.com/ru/hubs/desktops/) — ПК
+- `[★]` [Спортивное программирование](https://habr.com/ru/hubs/sport_programming/) — Интеллектуальные соревнования
+- `[★]` [NoSQL](https://habr.com/ru/hubs/nosql/) — Не только SQL
+- `[★]` [Ajax](https://habr.com/ru/hubs/AJAX/) — Asynchronous Javascript and XML
+- `[★]` [Децентрализованные сети](https://habr.com/ru/hubs/p2p/) — Оверлейная компьютерная сеть
+- `[ ]` [Презентации](https://habr.com/ru/hubs/presentation/) — Говорим и показываем на публике
+- `[★]` [Системы связи](https://habr.com/ru/hubs/netdev/) — Доставка данных из пункта А в пункт Б
+- `[★]` [Проектирование API](https://habr.com/ru/hubs/api/) — О создании API
+- `[★]` [GTD](https://habr.com/ru/hubs/gtd/) — Методика повышения личной эффективности
+- `[★]` [Flutter](https://habr.com/ru/hubs/flutter/) — Фреймворк для кросс-платформенной разработки
+- `[★]` [TDD](https://habr.com/ru/hubs/tdd/) — Разработка через тестирование
+- `[★]` [Семантические сети](https://habr.com/ru/hubs/sw/) — Веб 3.0
+- `[★]` [Спутниковые системы навигации](https://habr.com/ru/hubs/geo_systems/) — GPS, ГЛОНАСС и другие системы
+- `[★]` [VIM](https://habr.com/ru/hubs/vim/) — Свободный текстовый редактор
+- `[★]` [Доменные имена](https://habr.com/ru/hubs/domains/) — О доменах, администрировании и всём остальном
+- `[ ]` [Офисы IT-компаний](https://habr.com/ru/hubs/office/) — Как устроено офисное пространство IT-компаний
+- `[★]` [Монетизация игр](https://habr.com/ru/hubs/game_monetization/) — Монетизация в играх и о том, как это делать
+- `[★]` [CGI (графика)](https://habr.com/ru/hubs/cgi/) — Изображения, сгенерированные компьютером
+- `[★]` [Продвижение игр](https://habr.com/ru/hubs/game_promotion/) — Трюки, советы, практика
+- `[ ]` [Копирайт](https://habr.com/ru/hubs/copyright/) — Авторское право в интернете
+- `[★]` [MongoDB](https://habr.com/ru/hubs/mongodb/) — Документо-ориентированная система управления БД
+- `[★]` [PowerShell](https://habr.com/ru/hubs/powershell/) — Расширяемое средство автоматизации от Microsoft
+- `[★]` [WordPress](https://habr.com/ru/hubs/wordpress/) — Открытая система управления содержимым сайта
+- `[★]` [Управление персоналом](https://habr.com/ru/hubs/hr_management/) — Как правильно нанимать, управлять и расставаться
+- `[★]` [Cisco](https://habr.com/ru/hubs/cisconetworks/) — Цисководы всех стран, присоединяйтесь!
+- `[★]` [Apache](https://habr.com/ru/hubs/apache/) — Свободный веб-сервер
+- `[★]` [Xamarin](https://habr.com/ru/hubs/Xamarin/) — Инструменты для кросс-платформенной разработки
+- `[★]` [Sailfish OS](https://habr.com/ru/hubs/Sailfish_dev/) — Нюансы разработки под Sailfish OS
+- `[★]` [XML](https://habr.com/ru/hubs/xml/) — Расширяемый язык разметки
+- `[★]` [Microsoft SQL Server](https://habr.com/ru/hubs/mssql/) — Система управления реляционными базами данных
+- `[★]` [OpenStreetMap](https://habr.com/ru/hubs/openstreetmap/) — Некоммерческий веб-картографический проект
+- `[★]` [Google Web Toolkit](https://habr.com/ru/hubs/gwt/) — Свободный Java-фреймворк для Ajax-приложений
+- `[★]` [ASP](https://habr.com/ru/hubs/asp/) — Технология создания веб-приложений и веб-сервисов
+- `[★]` [Kubernetes](https://habr.com/ru/hubs/kubernetes/) — ПО для работы с контейнерными приложениями
+- `[★]` [Демосцена](https://habr.com/ru/hubs/demoscene/) — Киберкультура
+- `[★]` [CMS](https://habr.com/ru/hubs/cms/) — Системы управления сайтом
+- `[★]` [SaaS / S+S](https://habr.com/ru/hubs/saas/) — Бизнес-модель продажи и использования ПО
+- `[★]` [IPTV](https://habr.com/ru/hubs/iptv/) — Технология цифрового ТВ в сетях передачи данных
+- `[★]` [ERP-системы](https://habr.com/ru/hubs/erp/) — Планирование ресурсов предприятия
+- `[★]` [Управление продуктом](https://habr.com/ru/hubs/productpm/) — Учимся управлять продуктом
+- `[★]` [Google App Engine](https://habr.com/ru/hubs/gae/) — Платформа для размещения приложений
+- `[★]` [Oracle](https://habr.com/ru/hubs/oracle/) — Система управления базами данных
+- `[★]` [Canvas](https://habr.com/ru/hubs/canvas/) — Элемент HTML5
+- `[ ]` [Развитие стартапа](https://habr.com/ru/hubs/startuprise/) — Главное не размер стартапа, а умение его развивать
+- `[★]` [Scala](https://habr.com/ru/hubs/scala/) — Мультипарадигмальный язык программирования
+- `[★]` [Haskell](https://habr.com/ru/hubs/haskell/) — Чистый функциональный язык программирования
+- `[★]` [Mono и Moonlight](https://habr.com/ru/hubs/mono/) — Opensource-воплощение системы .NET Framework
+- `[★]` [Java ME](https://habr.com/ru/hubs/javame_dev/) — Все о J2ME-технологиях
+- `[★]` [Creative Commons](https://habr.com/ru/hubs/creative_commons/) — Свободные и несвободные публичные лицензии
+- `[★]` [Google API](https://habr.com/ru/hubs/google_api/) — API, предоставляемый сервисами Google
+- `[★]` [Qt](https://habr.com/ru/hubs/qt_software/) — Кроссплатформенный инструментарий разработки ПО
+- `[★]` [Sphinx](https://habr.com/ru/hubs/sphinx/) — Система полнотекстового поиска
+- `[★]` [Управление разработкой](https://habr.com/ru/hubs/dev_management/) — Планирование, отслеживание и контроль
+- `[★]` [Бизнес-модели](https://habr.com/ru/hubs/business_models/) — Предпринимательская деятельность в IT
+- `[★]` [DNS](https://habr.com/ru/hubs/dns/) — Domain Name System
+- `[★]` [Lisp](https://habr.com/ru/hubs/lisp/) — Старейший высокоуровневый язык программирования
+- `[★]` [Erlang/OTP](https://habr.com/ru/hubs/erlang/) — Функциональный язык программирования
+- `[★]` [UML Design](https://habr.com/ru/hubs/uml/) — Унифицированный язык моделирования
+- `[ ]` [Adobe Flash](https://habr.com/ru/hubs/flash_platform/) — Мультимедийная платформа компании Adobe Systems
+- `[★]` [Silverlight](https://habr.com/ru/hubs/silverlight/) — Программная платформа, разработанная Microsoft
+- `[★]` [SharePoint](https://habr.com/ru/hubs/sharepoint/) — Коллекция программных продуктов и компонентов
+- `[ ]` [PDF](https://habr.com/ru/hubs/pdf/) — Межплатформенный формат электронных документов
+- `[★]` [VK API](https://habr.com/ru/hubs/vk_api/) — Пишем для VK
+- `[★]` [Яндекс API](https://habr.com/ru/hubs/yandex_api/) — Пишем под сервисы Яндекса
+- `[★]` [Help Desk Software](https://habr.com/ru/hubs/helpdesk/) — Программное обеспечение для служб поддержки
+- `[★]` [Микроформаты](https://habr.com/ru/hubs/microformats/) — Способ семантической разметки на веб-страницах
+- `[★]` [Brainfuck](https://habr.com/ru/hubs/brainfuck/) — Эзотерический язык программирования
+- `[★]` [Fidonet](https://habr.com/ru/hubs/fido/) — Международная любительская компьютерная сеть
+- `[★]` [Maps API](https://habr.com/ru/hubs/map_api/) — API картографических сервисов
+- `[★]` [CAD/CAM](https://habr.com/ru/hubs/cad_cam/) — CAD/CAM-системы
+- `[★]` [Yii](https://habr.com/ru/hubs/yii/) — Фреймворк, реализующий парадигму MVC
+- `[★]` [LabVIEW](https://habr.com/ru/hubs/labview/) — Среда разработки и платформа
+- `[★]` [Small Basic](https://habr.com/ru/hubs/smallbasic/) — Очень простой язык программирования
+- `[★]` [Параллельное программирование](https://habr.com/ru/hubs/parallel_programming/) — Распараллеливаем вычисления
+- `[★]` [IIS](https://habr.com/ru/hubs/iis/) — Набор серверов Microsoft для служб Интернета
+- `[★]` [Amazon Web Services](https://habr.com/ru/hubs/aws/) — Инфраструктура платформ облачных веб-сервисов
+- `[★]` [XSLT](https://habr.com/ru/hubs/xslt/) — Язык преобразования XML-документов
+- `[★]` [Eclipse](https://habr.com/ru/hubs/eclipse/) — Свободная интегрированная среда разработки
+- `[★]` [Графический дизайн](https://habr.com/ru/hubs/graph_design/) — Художественно-проектная деятельность
+- `[★]` [CTF](https://habr.com/ru/hubs/ctf/) — Командные соревнования по инфобезу в формате CTF
+- `[★]` [Dart](https://habr.com/ru/hubs/dart/) — Язык программирования, созданный Google
+- `[★]` [Lua](https://habr.com/ru/hubs/lua/) — Скриптовый язык программирования
+- `[★]` [Библиотека ExtJS/Sencha](https://habr.com/ru/hubs/extjs/) — Библиотека JavaScript
+- `[★]` [Symfony](https://habr.com/ru/hubs/symfony/) — Свободный фреймворк, написанный на PHP5
+- `[★]` [LaTeX](https://habr.com/ru/hubs/latex/) — Набор макросов, надстройка над TeX
+- `[★]` [UEFI](https://habr.com/ru/hubs/UEFI/) — Unified Extensible Firmware Interface
+- `[★]` [Drupal](https://habr.com/ru/hubs/drupal/) — Система управления сайтом
+- `[★]` [Doctrine ORM](https://habr.com/ru/hubs/doctrine/) — Объектно-реляционный проектор (ORM) для PHP
+- `[★]` [Zend Framework](https://habr.com/ru/hubs/zend_framework/) — Свободный фреймворк для разработки веб-приложений
+- `[★]` [INFOLUST](https://habr.com/ru/hubs/infolust/) — Мобильные метки
+- `[★]` [Mercurial](https://habr.com/ru/hubs/mercurial/) — Распределённая система управления версиями
+- `[★]` [Функциональное программирование](https://habr.com/ru/hubs/funcprog/) — От Lisp до Haskell
+- `[★]` [Facebook API](https://habr.com/ru/hubs/facebook_api/) — Работа с APi Facebook
+- `[★]` [CRM-системы](https://habr.com/ru/hubs/crm/) — Системы управления взаимоотношениями с клиентами
+- `[★]` [MODX](https://habr.com/ru/hubs/modx/) — Система управления содержимым с открытым кодом
+- `[★]` [Prolog](https://habr.com/ru/hubs/prolog/) — Язык и система логического программирования
+- `[★]` [Asterisk](https://habr.com/ru/hubs/asterisk/) — Свободное решение компьютерной телефонии
+- `[★]` [Управление продажами](https://habr.com/ru/hubs/sales/) — Sales-manager - это тот, кто всех кормит
+- `[★]` [Cocoa](https://habr.com/ru/hubs/cocoa/) — Среда разработки приложений Mac OS X
+- `[★]` [GreaseMonkey](https://habr.com/ru/hubs/greasemonkey/) — Расширение для браузера Mozilla Firefox
+- `[★]` [X API](https://habr.com/ru/hubs/x_api/) — API, предоставляемый сервисом X
+- `[★]` [Прототипирование](https://habr.com/ru/hubs/prototyping/) — Важный этап разработки продуктов
+- `[★]` [CodeIgniter](https://habr.com/ru/hubs/codeigniter/) — MVC-фреймворк с открытым исходным кодом
+- `[★]` [Управление сообществом](https://habr.com/ru/hubs/community_management/) — Создание, поддержка и развитие сообщества
+- `[★]` [Cubrid](https://habr.com/ru/hubs/cubrid/) — Полнофункциональная СУБД
+- `[ ]` [LiveStreet](https://habr.com/ru/hubs/livestreet/) — Система управления содержимым с открытым кодом
+- `[★]` [MooTools](https://habr.com/ru/hubs/mootools/) — Cвободный JavaScript-фреймворк
+- `[★]` [Twisted](https://habr.com/ru/hubs/twisted/) — Событийно-ориентированный сетевой фреймворк
+- `[★]` [Groovy & Grails](https://habr.com/ru/hubs/groovy_grails/) — Язык программирования Groovy и фреймворк Grails
+- `[★]` [Fortran](https://habr.com/ru/hubs/fortran/) — Первый язык программирования высокого уровня
+- `[★]` [Joomla](https://habr.com/ru/hubs/joomla/) — Cистема управления содержимым (CMS)
+- `[★]` [Cobol](https://habr.com/ru/hubs/cobol/) — COmmon Business-Oriented Language
+- `[★]` [Microsoft Access](https://habr.com/ru/hubs/ms_access/) — Реляционная система управления базами данных
+- `[★]` [Геоинформационные сервисы](https://habr.com/ru/hubs/geo/) — Карты и геотеггинг в вебе
+- `[★]` [GTK+](https://habr.com/ru/hubs/gtk/) — Кроссплатформенная библиотека элементов интерфейса
+- `[★]` [1С-Битрикс](https://habr.com/ru/hubs/bitrix/) — Продукты компании 1С-Битрикс
+- `[★]` [Action Script](https://habr.com/ru/hubs/action_script/) — Объектно-ориентированный язык программирования
+- `[★]` [Bada](https://habr.com/ru/hubs/bada_dev/) — Мобильная платформа производства Samsung
+- `[★]` [Apache Flex](https://habr.com/ru/hubs/flex/) — Комплект средств разработки (SDK)
+- `[★]` [GitHub](https://habr.com/ru/hubs/github/) — Веб-сервис для хостинга и разработки IT-проектов
+- `[★]` [Интернет-маркетинг](https://habr.com/ru/hubs/internetmarketing/) — Аспекты традиционного маркетинга в Интернете
+- `[ ]` [3D-принтеры](https://habr.com/ru/hubs/3d-printers/) — Всё о 3D-принтерах и технологии 3D-печати
+- `[★]` [Контент и копирайтинг](https://habr.com/ru/hubs/contentmarketing/) — Завоёвываем пользователей с помощью текстов
+- `[★]` [Поисковая оптимизация](https://habr.com/ru/hubs/seo/) — Выходим на первые позиции поисковой выдачи
+- `[★]` [Медийная реклама](https://habr.com/ru/hubs/display_adv/) — Старые добрые баннеры и всё о них
+- `[★]` [Монетизация веб-сервисов](https://habr.com/ru/hubs/web_monetization/) — Всё о монетизации веб-сервисов
+- `[★]` [Открытые данные](https://habr.com/ru/hubs/opendata/) — Данные будут свободны!
+- `[★]` [Emacs](https://habr.com/ru/hubs/emacs/) — Семейство расширяемых текстовых редакторов
+- `[★]` [Контекстная реклама](https://habr.com/ru/hubs/context/) — Контекстная реклама от А до Я
+- `[★]` [Монетизация IT-систем](https://habr.com/ru/hubs/it_monetization/) — Учимся монетизировать IT-системы
+- `[ ]` [Брендинг](https://habr.com/ru/hubs/branding/) — Брендируйтесь полностью!
+- `[★]` [Повышение конверсии](https://habr.com/ru/hubs/conversion/) — Расти конверсия большая и маленькая
+- `[ ]` [Конференции](https://habr.com/ru/hubs/tech_events/) — Обмен опытом участников IT-индустрии
+- `[★]` [R](https://habr.com/ru/hubs/r/) — Язык для статистической обработки данных
+- `[ ]` [Сотовая связь](https://habr.com/ru/hubs/cellular/) — О SIM-картах, операторах и сетях связи
+- `[ ]` [Умный дом](https://habr.com/ru/hubs/home_automation/) — Управлением домом 2.0
+- `[★]` [SQLite](https://habr.com/ru/hubs/sqlite/) — Компактная встраиваемая реляционная база данных
+- `[★]` [Raspberry Pi](https://habr.com/ru/hubs/raspberrypi/) — Одноплатный компьютер компактного размера
+- `[★]` [Mesh-сети](https://habr.com/ru/hubs/mesh_networking/) — Сетевая топология компьютерной сети
+- `[★]` [Serverless](https://habr.com/ru/hubs/serverless/) — Технологии бессерверных вычислений
+- `[★]` [Реверс-инжиниринг](https://habr.com/ru/hubs/reverse-engineering/) — Расковырять и понять как работает
+- `[★]` [Резервное копирование](https://habr.com/ru/hubs/backup/) — Спасти и сохранить
+- `[ ]` [Криптовалюты](https://habr.com/ru/hubs/cryptocurrency/) — Деньги 2.0
+- `[★]` [IPv6](https://habr.com/ru/hubs/ipv6/) — Новая версия протокола IP
+- `[★]` [Rust](https://habr.com/ru/hubs/rust/) — Мультипарадигмальный компилируемый язык
+- `[★]` [ECM/СЭД](https://habr.com/ru/hubs/ecm/) — Системы электронного документооборота
+- `[ ]` [Терминология IT](https://habr.com/ru/hubs/terminator/) — Термины, понятия, аббревиатуры
+- `[★]` [WebGL](https://habr.com/ru/hubs/webgl/) — Программная библиотека для JavaScript
+- `[★]` [Профессиональная литература](https://habr.com/ru/hubs/lib/) — Полезное чтиво
+- `[★]` [Firebird/Interbase](https://habr.com/ru/hubs/firebird/) — Система управления базами данных
+- `[★]` [Derby.js](https://habr.com/ru/hubs/derbyjs/) — Full-stack framework
+- `[★]` [D](https://habr.com/ru/hubs/d/) — Мультипарадигмальный компилируемый язык
+- `[★]` [Тестирование веб-сервисов](https://habr.com/ru/hubs/web_testing/) — Семь раз оттесть, один раз деплой
+- `[★]` [Xcode](https://habr.com/ru/hubs/xcode/) — Интегрированная среда разработки ПО
+- `[★]` [Laravel](https://habr.com/ru/hubs/laravel/) — Бесплатный веб-фреймворк с открытым кодом
+- `[★]` [Разработка под e-commerce](https://habr.com/ru/hubs/ecommerce_development/) — Разработка систем электронной коммерции
+- `[★]` [Исследования и прогнозы в IT](https://habr.com/ru/hubs/research/) — Исследования, тренды и прогнозы в IT-сфере
+- `[ ]` [Фриланс](https://habr.com/ru/hubs/freelance/) — Всё, что вы хотели знать про удалённую работу
+- `[ ]` [Лайфхаки для гиков](https://habr.com/ru/hubs/lifehacks/) — Хитрости жизни хозяйке на заметку
+- `[★]` [Julia](https://habr.com/ru/hubs/julia/) — Высокоуровневый высокопроизводительный язык
+- `[★]` [SAN](https://habr.com/ru/hubs/san/) — Сеть хранения данных
+- `[★]` [Atlassian](https://habr.com/ru/hubs/Atlassian/) — Jira, Confluence и вот это всё
+- `[★]` [Smalltalk](https://habr.com/ru/hubs/smalltalk/) — Объектно-ориентированный язык программирования
+- `[ ]` [Мозг](https://habr.com/ru/hubs/brain/) — Как он работает
+- `[★]` [DevOps](https://habr.com/ru/hubs/devops/) — Методология разработки программного обеспечения
+- `[ ]` [Здоровье](https://habr.com/ru/hubs/health/) — «Это норма» или как прожить подольше
+- `[★]` [Сжатие данных](https://habr.com/ru/hubs/data_compression/) — Упаковываем и распаковываем информацию
+- `[ ]` [Учебный процесс в IT](https://habr.com/ru/hubs/study/) — Обсуждаем обучение, курсы, тесты и стажировки
+- `[★]` [Производство и разработка электроники](https://habr.com/ru/hubs/electronics/) — Как наладить процесс
+- `[ ]` [Хакатоны](https://habr.com/ru/hubs/hackathons/) — Марафоны программирования
+- `[★]` [Agile](https://habr.com/ru/hubs/agile/) — Гибкая методология разработки
+- `[★]` [Тестирование игр](https://habr.com/ru/hubs/game_testing/) — Не так весело как кажется
+- `[ ]` [Мультикоптеры](https://habr.com/ru/hubs/multicopters/) — Квадро и прочие коптеры
+- `[★]` [FPGA](https://habr.com/ru/hubs/fpga/) — Программируемые логические интегральные схемы
+- `[★]` [Kotlin](https://habr.com/ru/hubs/kotlin/) — Статически типизированный язык программирования
+- `[★]` [Верстка писем](https://habr.com/ru/hubs/devmail/) — Все, что сложнее plain text
+- `[★]` [Forth](https://habr.com/ru/hubs/forth/) — Конкатенативный язык программирования
+- `[ ]` [Читальный зал](https://habr.com/ru/hubs/read/) — Полезное чтиво по IT-темам
+- `[★]` [Natural Language Processing](https://habr.com/ru/hubs/natural_language_processing/) — Компьютерный анализ и синтез естественных языков
+- `[★]` [Схемотехника](https://habr.com/ru/hubs/circuit-design/) — Проектирование электронных схем
+- `[ ]` [Научная фантастика](https://habr.com/ru/hubs/sci-fi/) — Любимый жанр гиков
+- `[ ]` [IT-эмиграция](https://habr.com/ru/hubs/it_immigration/) — Эмиграция IT-специалистом
+- `[★]` [Unreal Engine](https://habr.com/ru/hubs/unreal_engine/) — Популярный игровой движок
+- `[ ]` [Изучение языков](https://habr.com/ru/hubs/learning_languages/) — Говорим не только на родном
+- `[★]` [Service Desk](https://habr.com/ru/hubs/service_desk/) — Все о технической поддержке
+- `[★]` [Дизайн игр](https://habr.com/ru/hubs/game_design/) — Визуальное игростроение
+- `[★]` [Управление e-commerce](https://habr.com/ru/hubs/ecommerce/) — Электронная коммерция и всё, что с ней связано
+- `[★]` [Локализация продуктов](https://habr.com/ru/hubs/localization/) — Адаптация и перевод
+- `[★]` [Микросервисы](https://habr.com/ru/hubs/microservices/) — Микросервисная архитектура и все что с ней связано
+- `[★]` [VueJS](https://habr.com/ru/hubs/vuejs/) — Прогрессивный JavaScript-фреймворк
+- `[ ]` [Логические игры](https://habr.com/ru/hubs/logic_games/) — Развиваем логику
+- `[ ]` [Медгаджеты](https://habr.com/ru/hubs/medgadgets/) — Гаджеты на службе медицины и здоровья
+- `[★]` [Инженерные системы](https://habr.com/ru/hubs/engineering_systems/) — Инфраструктурные и инженерные системы
+- `[ ]` [Венчурные инвестиции](https://habr.com/ru/hubs/venturecap/) — Не знаете куда инвестировать? Тогда мы идём к вам!
+- `[★]` [Data Engineering](https://habr.com/ru/hubs/data_engineering/) — Обсуждаем вопросы сбора и подготовки данных
+- `[ ]` [Автомобильные гаджеты](https://habr.com/ru/hubs/autogadgets/) — Устройства и гаджеты для автомобилей
+- `[ ]` [Суперкомпьютеры](https://habr.com/ru/hubs/supercomputers/) — Компьютеры сына маминой подруги
+- `[ ]` [Удалённая работа](https://habr.com/ru/hubs/remote/) — Удалённая работа и жизнь распределённых команд
+- `[ ]` [Лазеры](https://habr.com/ru/hubs/lasers/) — Оптические квантовые генераторы
+- `[★]` [Системы сборки](https://habr.com/ru/hubs/build_automation/) — Системы автоматизации сборки
+- `[ ]` [Образование за рубежом](https://habr.com/ru/hubs/edu/) — Истории образования за рубежом
+- `[★]` [Распределённые системы](https://habr.com/ru/hubs/distributed_systems/) — Нюансы проектирования распределенных систем
+- `[ ]` [Квантовые технологии](https://habr.com/ru/hubs/quantum/) — Квантовые вычисления, алгоритмы и вот это всё
+- `[ ]` [Биология](https://habr.com/ru/hubs/biology/) — Всё о живых системах
+- `[ ]` [Химия](https://habr.com/ru/hubs/Chemistry/) — Наука о веществах, их строении и свойствах
+- `[★]` [Компьютерная анимация](https://habr.com/ru/hubs/animation/) — Мультипликация при помощи компьютера
+- `[ ]` [Киберспорт](https://habr.com/ru/hubs/cybersport/) — Спорт в виртуальной реальности
+- `[ ]` [Экология](https://habr.com/ru/hubs/Ecology/) — Бережём природу
+- `[★]` [Growth Hacking](https://habr.com/ru/hubs/growthhacking/) — Взлом роста спроса
+- `[ ]` [Интервью](https://habr.com/ru/hubs/interviews/) — Интервью с представителями IT-индустрии
+- `[★]` [Matlab](https://habr.com/ru/hubs/matlab/) — Математическое моделирование и одноимённый ЯП
+- `[★]` [Office 365](https://habr.com/ru/hubs/office365dev/) — Программный продукт Microsoft
+- `[★]` [Биллинговые системы](https://habr.com/ru/hubs/billing/) — Автоматизированные системы расчётов
+- `[★]` [WebAssembly](https://habr.com/ru/hubs/webassembly/) — Низкоуровневый байт-код для исполнения в браузере
+- `[★]` [Google Cloud Platform](https://habr.com/ru/hubs/googlecloud/) — Облачная платформа от Google
+- `[ ]` [Телемедицина](https://habr.com/ru/hubs/telemedicine/) — Технологии для обмена медицинской информацией
+- `[★]` [Godot](https://habr.com/ru/hubs/godot/) — Открытый кроссплатформенный 2D/3D-движок для игр
+- `[★]` [Подготовка технической документации](https://habr.com/ru/hubs/technical_writing/) — Всё о деятельности технических писателей
+- `[★]` [TensorFlow](https://habr.com/ru/hubs/tensorflow/) — открытая библиотека для машинного обучения
+- `[★]` [Gradle](https://habr.com/ru/hubs/gradle/) — Система автоматизации сборки Java-проектов
+- `[★]` [Elixir/Phoenix](https://habr.com/ru/hubs/elixirphoenix/) — Хаб про Elixir/Phoenix
+- `[★]` [Голосовые интерфейсы](https://habr.com/ru/hubs/voice_interfaces/) — управляем устройствами при помощи голосовых команд
+- `[★]` [Email-маркетинг](https://habr.com/ru/hubs/emailmarketing/) — Стратегия и тактика email-рассылок
+- `[★]` [Solidity](https://habr.com/ru/hubs/solidity/) — Язык программирования контрактов для Ethereum
+- `[★]` [1С](https://habr.com/ru/hubs/1C/) — Разработка и администрирование 1С
+- `[★]` [Magento](https://habr.com/ru/hubs/magento/) — Система управления интернет-магазинами
+- `[★]` [Визуальное программирование](https://habr.com/ru/hubs/visual_programming/) — Всё о попытках визуализировать программирование
+- `[★]` [F#](https://habr.com/ru/hubs/fsharp/) — Язык из семейства языков .NET Framework
+- `[★]` [Visual Basic for Applications](https://habr.com/ru/hubs/vba/) — Visual Basic для автоматизации в приложениях
+- `[★]` [SvelteJS](https://habr.com/ru/hubs/sveltejs/) — Фреймворк для создания быстрых web-приложений
+- `[ ]` [Операционные системы](https://habr.com/ru/hubs/os/) — Без них как-то неудобно, ощущения не те
+- `[★]` [Google Cloud Vision API](https://habr.com/ru/hubs/google_cloud_vision_api/) — API для компьютерного «понимания» изображений
+- `[★]` [Elm](https://habr.com/ru/hubs/elm/) — Функциональный язык программирования
+- `[★]` [Текстовые редакторы и IDE](https://habr.com/ru/hubs/txt_ide/) — Подручные инструменты для разработки кода
+- `[ ]` [Видеоконференцсвязь](https://habr.com/ru/hubs/video_conferencing/) — Серверы, терминалы, ПО и интеграция
+- `[★]` [Jetpack Compose](https://habr.com/ru/hubs/jetpack-compose/) — декларативный UI Framework для Android
+- `[★]` [CoffeeScript](https://habr.com/ru/hubs/coffeescript/) — Язык программирования, транслируемый в JavaScript
+- `[★]` [Puppet](https://habr.com/ru/hubs/puppet/) — Система управления конфигурациями
+- `[★]` [Clojure](https://habr.com/ru/hubs/clojure/) — Уголок языков Clojure и Clojure REPL
+- `[★]` [Openshift](https://habr.com/ru/hubs/openshift/) — Опенсорсная платформа приложений-контейнеров
+- `[★]` [Tarantool](https://habr.com/ru/hubs/tarantool/) — Платформа для создания высоконагруженных СУБД
+- `[★]` [Phalcon](https://habr.com/ru/hubs/phalcon/) — Высокопроизводительный PHP-фреймворк
+- `[ ]` [Любительская радиосвязь](https://habr.com/ru/hubs/radio-communications/) — Для тех, кто на одной волне
+- `[★]` [IPFS](https://habr.com/ru/hubs/IPFS/) — InterPlanetary File System
+- `[★]` [Developer Relations](https://habr.com/ru/hubs/devrel/) — Всё от деврелов, о деврелах и для деврелов
+- `[★]` [Processing](https://habr.com/ru/hubs/processing_lang/) — Субъязык программирования, основанный на Java
+- `[★]` [Ember.js](https://habr.com/ru/hubs/emberjs/) — JavaScript-фреймворк для веб-приложений
+- `[★]` [Haxe](https://habr.com/ru/hubs/haxe/) — Опенсорсный инструментарий на высокоуровневом ЯП
+- `[★]` [TYPO3](https://habr.com/ru/hubs/typo3/) — CMS/CMF с открытым исходным кодом на PHP
+- `[★]` [Bug hunters](https://habr.com/ru/hubs/bughunters/) — Хаб исследователей безопасности
+- `[★]` [NestJS](https://habr.com/ru/hubs/nestjs/) — фреймворк для создания приложений на Node.js
+- `[★]` [React Native](https://habr.com/ru/hubs/react-native/) — фреймворк для разработки нативных приложений
+- `[★]` [Разработка публичных облаков](https://habr.com/ru/hubs/devcloud/) — Про публичные облака на языке их создателей
+- `[★]` [Wiki-проекты](https://habr.com/ru/hubs/wiki/) — Всё о Wiki-проектах
+- `[★]` [Zig](https://habr.com/ru/hubs/zig/) — Жизнеспособная альтернатива языку C
+- `[ ]` [Microsoft Excel](https://habr.com/ru/hubs/excel/) — Инструмент MS Office для работы с таблицами
+- `[★]` [htmx](https://habr.com/ru/hubs/htmx/) — учим старый HTML новым трюкам
+- `[★]` [$mol](https://habr.com/ru/hubs/smol/) — Мал, да удал
+- `[ ]` [Google Таблицы](https://habr.com/ru/hubs/google_sheets/) — Онлайн-инструмент для работы с таблицами от Google
+- `[★]` [Nx](https://habr.com/ru/hubs/nx/) — система сборки для работы с монорепозиториями
+- `[ ]` [Лучшие рекомендации](https://habr.com/ru/hubs/top_picks/) — Обзоры, сравнения и подборки лучших товаров и сервисов
+- `[ ]` [Адвент-календарь 2024](https://habr.com/ru/hubs/advent2024/) — Новогодний хабрафан с Капитаном Слизнем
