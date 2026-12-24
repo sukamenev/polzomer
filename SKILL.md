@@ -1,5 +1,6 @@
 ---
 name: polzomer
+version: 0.1.1
 description: >-
   Evaluate, review, and improve the reader utility and ergonomics of technical,
   scientific, and non-fiction articles in any language, with dedicated Habr
@@ -321,3 +322,15 @@ When editing a draft:
    explicit pointer (*"see below"*).
 5. Output a concise diff summary and **`Q/10` before → after** (plus minutes
    saved).
+
+---
+
+## Semantic Versioning
+
+Polzomer follows [Semantic Versioning 2.0.0](https://semver.org/); the current version is `0.1.1`. The `version` field in this file is the source of truth, mirrored in `README.md`, `README.ru.md`, and `CHANGELOG.md`.
+
+- **MAJOR** — incompatible changes to commands, output contract, scoring scale, or required metadata.
+- **MINOR** — backwards-compatible new commands, modes, rules, checks, or reference material.
+- **PATCH** — backwards-compatible fixes, wording, formatting, link updates, or typo corrections.
+
+When releasing a change, update the `version` field, add a dated `CHANGELOG.md` entry, and tag the repository `vX.Y.Z`.
