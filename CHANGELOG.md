@@ -2,6 +2,12 @@
 
 All notable changes to Polzomer are documented here. The project follows [Semantic Versioning 2.0.0](https://semver.org/).
 
+## [0.1.3] - 2026-12-24
+
+### Changed
+- Clarified the command split: a bare `polzomer [file]` invocation is explicitly Score mode.
+- `score` is now strictly a brief Q/10 report with takeaway and up to five main weak spots; `review` is the detailed section/line walkthrough with strengths, warnings, and Habr settings.
+
 ## [0.1.2] - 2026-12-24
 
 ### Changed

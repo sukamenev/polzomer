@@ -1,6 +1,6 @@
 ---
 name: polzomer
-version: 0.1.2
+version: 0.1.3
 description: >-
   Evaluate, review, and improve the reader utility and ergonomics of technical,
   scientific, and non-fiction articles in any language, with dedicated Habr
@@ -48,13 +48,15 @@ draft in the working directory (ask if ambiguous).
 
 | Command (and aliases) | Mode | Modifies file? |
 |---|---|---|
-| `polzomer [file]` / `polzomer score [file]` | **Score (`Q/10`).** Compute reading time and `Q` internally, then present a clean, author-friendly report starting with bold **`Q/10`**, human-readable strengths/weak spots (no raw letter dump), core reader takeaway, and concrete cuts. | No |
-| `polzomer review [file]` | **Author Review.** Full author-friendly assessment + concrete section/line recommendations to raise `Q`. If the draft is formatted for Habr and lacks `Хабы:` at the top, warn that the hubs list is missing. | No |
+| `polzomer [file]` / `polzomer score [file]` | **Score (`Q/10`).** Default when no subcommand is given. Brief report only: compute reading time and `Q` internally, show bold **`Q/10`**, a 1–2 sentence reader takeaway, and up to five main weak spots, each one line with a concrete fix. No section-by-section walkthrough, no full strengths list, no Habr publication settings. | No |
+| `polzomer review [file]` | **Full Author Review.** Detailed section-by-section and paragraph/line-level assessment: what each section contributes, what holds `Q` back, concrete fixes with line references, strengths, and warnings. For Habr drafts check the header/TOC and recommend publication settings. Use this instead of `score` for the full breakdown. | No |
 | `polzomer tune [file]` / `polzomer fix [file]` | **Improve Draft.** Sharpen structure, cut water, AI filler, decorative low-density tables, and unexamined config ballast while preserving the author's voice, facts, numbers, quotes, and working code. Report **`Q/10` before → after**. | Yes (back up first if user rules require backups) |
 | `polzomer habr [file]` | **Habr Pre-Flight Check.** Load [references/habr_hubs.md](./references/habr_hubs.md). Check Habr header (`Название:`, `Хабы:`, `Аннотация:`), cover image, `#`/`##` section hierarchy, links, and `<anchor>` TOC on long drafts; score novelty and reader shift at the specialist bar of `[★]` hubs; apply Profiled-Hub Mismatch penalty if needed; suggest optimal hubs and publication settings (format, translation flag, difficulty level, tags, target audience). | No |
 | `polzomer hubs [file]` | **Pick Habr Hubs.** Load [references/habr_hubs.md](./references/habr_hubs.md) and select **1 to 5** genuinely matching hubs (fewer than 5 if fewer truly fit — never pad!). Show `[★]` status and output a ready-to-paste `Хабы:` header line. | No |
 | `polzomer tune_habr [file]` / `polzomer tune habr [file]` / `polzomer fix_habr [file]` | **Improve Draft for Habr.** Run `tune` with Habr formatting & `[★]`-hub standards: ensure `Название:`, insert 1–5 matching `Хабы:` if missing, auto-generate `Аннотация:` (with a subtle hook) if missing, warn if cover image is missing, normalize `#`/`##` heading levels, clean links, and auto-generate a nested numbered `<anchor>` Table of Contents for long articles; also recommend format, translation flag, difficulty level, tags, and target audience for the publication form. | Yes (back up first if user rules require backups) |
 | `polzomer compare <old> <new>` | **Compare Revisions.** Compare both versions in plain human terms (`Q/10` before → after) and verify that cutting bloat did not remove essential caveats, reproducible details, numbers, or author voice. | No |
+
+A bare command without a subcommand (for example, `polzomer article.md`) runs **Score** mode, not `review`.
 
 ---
 
@@ -70,6 +72,8 @@ Authors do **not** want a cryptic wall of single-letter variables (`A = 8, F = 9
 6. **Habr publication settings (in `habr`, `tune_habr`, and for Habr drafts in `review`):** recommend the exact form values — **Формат публикации** (`Не указан`, `Пост`, `Туториал`, `Аналитика`, `Репортаж`, `Дайджест`, `Интервью`, `FAQ`, `Мнение`, `Обзор`, `Ретроспектива`, `Роадмэп`, `Кейс`, `Переведённый материал`), **Публикация является переводом** (checkbox), **Уровень сложности** (`Не указан`, `Простой`, `Средний`, `Сложный`), **Теги** (5–10 relevant keywords, max 10), **Аудитория** (one primary target audience from the form list below, or `Другое`), and **Хабы** (1–5 matching hubs). Explain each choice in one short line; do not insert form-only fields into the article body unless asked.
 
 *(Only show the raw single-letter formula variables `A, F, N, T, P, E, W, J, H, V, C` if the user explicitly asks to see the math breakdown.)*
+
+**Mode depth:** `score` (and a bare `polzomer` invocation) outputs only items 1–3 plus critical warnings, capped at five weak spots. `review` uses the full report: items 1–5 plus section-by-section detail, and item 6 for Habr drafts. `habr`, `tune`, `tune_habr`, and `compare` follow their own modes described above.
 
 ---
 
@@ -327,7 +331,7 @@ When editing a draft:
 
 ## Semantic Versioning
 
-Polzomer follows [Semantic Versioning 2.0.0](https://semver.org/); the current version is `0.1.2`. The `version` field in this file is the source of truth, mirrored in `README.md`, `README.ru.md`, and `CHANGELOG.md`.
+Polzomer follows [Semantic Versioning 2.0.0](https://semver.org/); the current version is `0.1.3`. The `version` field in this file is the source of truth, mirrored in `README.md`, `README.ru.md`, and `CHANGELOG.md`.
 
 - **MAJOR** — incompatible changes to commands, output contract, scoring scale, or required metadata.
 - **MINOR** — backwards-compatible new commands, modes, rules, checks, or reference material.
