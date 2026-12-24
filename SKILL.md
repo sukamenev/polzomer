@@ -230,12 +230,14 @@ Habr mode (`habr`, `hubs`, `tune_habr`) or when `review` detects a Habr draft.
         2. [Другой подраздел](#r1_2)
      2. [Второй раздел](#r2)
      ```
-     And in the article body:
+     And in the article body (keep a blank line after each `<anchor>` line):
      ```markdown
      <anchor>r1</anchor>
+
      # Название раздела
 
      <anchor>r1_1</anchor>
+
      ## Название подраздела
      ```
 2. **Profiled (`[★]`) Hub Bar & Mismatch Penalty (for Authors):**
