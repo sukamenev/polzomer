@@ -2,6 +2,12 @@
 
 All notable changes to Polzomer are documented here. The project follows [Semantic Versioning 2.0.0](https://semver.org/).
 
+## [0.1.2] - 2026-12-24
+
+### Changed
+- Unified scoring dimension wording with the article: N — Novelty & Contribution (`новизна и вклад`), P — Shift in Practice or Understanding (`сдвиг в практике или понимании`), E — Semantic & Visual Ergonomics (`смысловая и визуальная эргономика`).
+- Synced the Russian standalone prompt with the article: date is now "на текущий момент", W mentions copy-pasted default configs, and response wording matches.
+
 ## [0.1.1] - 2026-12-24
 
 ### Added

@@ -2,7 +2,7 @@
 
 [Русская версия (README на русском)](./README.ru.md)
 
-Current version: **0.1.1** (see [CHANGELOG.md](./CHANGELOG.md)); the skill follows Semantic Versioning.
+Current version: **0.1.2** (see [CHANGELOG.md](./CHANGELOG.md)); the skill follows Semantic Versioning.
 
 Author-first AI skill that evaluates and improves the **real human utility and ergonomics** of technical and non-fiction articles (`0..10`) instead of chasing AI detectors. Adapts automatically to the language of the article and includes dedicated pre-flight tools for Habr (`[★]` profiled hubs, `<anchor>` TOC, header & cover checks).
 

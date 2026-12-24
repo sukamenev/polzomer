@@ -1,6 +1,6 @@
 ---
 name: polzomer
-version: 0.1.1
+version: 0.1.2
 description: >-
   Evaluate, review, and improve the reader utility and ergonomics of technical,
   scientific, and non-fiction articles in any language, with dedicated Habr
@@ -87,7 +87,7 @@ words/min** (minimum `1` min).
 - **`F` — Current Applicability (`0..10`):** Whether versions, commands, APIs,
   and assumptions hold today. Do not penalize older texts if the method remains
   valid.
-- **`N` — Added Value & Novelty (`−10..+10`):**
+- **`N` — Novelty & Contribution (`−10..+10`):**
   - `−10`: rehash of common knowledge with zero added value.
   - `−5`: secondary compilation, borrowed meme collection, **or routine
     installation/benchmark report** (e.g., *"how I ran model A on engine X and
@@ -111,7 +111,7 @@ words/min** (minimum `1` min).
     penalize missing third-party sources on brand-new topics; instead add a
     **`Needs verification` / `Требует проверки`** note stating how to verify.
     Penalize sweeping generalizations drawn from a single test.
-- **`P` — Reader Shift (`0..10`):** How much the reader's decisions or
+- **`P` — Shift in Practice or Understanding (`0..10`):** How much the reader's decisions or
   understanding change (`8`: can now solve the task or explain the mechanism;
   `10`: can spot and verify a costly flaw in standard practice).
 - **`E` — Semantic & Visual Ergonomics for Human Readers (`0..10`):** Articles
@@ -327,7 +327,7 @@ When editing a draft:
 
 ## Semantic Versioning
 
-Polzomer follows [Semantic Versioning 2.0.0](https://semver.org/); the current version is `0.1.1`. The `version` field in this file is the source of truth, mirrored in `README.md`, `README.ru.md`, and `CHANGELOG.md`.
+Polzomer follows [Semantic Versioning 2.0.0](https://semver.org/); the current version is `0.1.2`. The `version` field in this file is the source of truth, mirrored in `README.md`, `README.ru.md`, and `CHANGELOG.md`.
 
 - **MAJOR** — incompatible changes to commands, output contract, scoring scale, or required metadata.
 - **MINOR** — backwards-compatible new commands, modes, rules, checks, or reference material.
