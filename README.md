@@ -27,9 +27,9 @@ gh skill install sukamenev/polzomer
 | `polzomer [file]` *(or `score`)* | Shows bold **`Q / 10`**, core takeaway, and plain-language weak spots to fix (no raw letter dump). |
 | `polzomer review [file]` | Detailed section-by-section editorial recommendations to raise the score. |
 | `polzomer tune [file]` *(or `fix`)* | Sharpens the draft, cutting water, AI filler, and unexamined config ballast while keeping the author's voice (`Q` before → after). |
-| `polzomer habr [file]` | Habr pre-flight check: header, cover warning, `#`/`##` headings, clean links, `<anchor>` TOC, and `[★]` profiled-hub bar. |
+| `polzomer habr [file]` | Habr pre-flight check: header, cover warning, `#`/`##` headings, clean links, `<anchor>` TOC, `[★]` profiled-hub bar, plus recommendations for format, difficulty level, tags, and target audience. |
 | `polzomer hubs [file]` | Picks 1–5 genuinely matching Habr hubs from the bundled 439-hub catalog (`[★]` marked). |
-| `polzomer tune_habr [file]` | Tunes the draft for Habr, adding missing title, annotation, 1–5 hubs, and a nested `<anchor>` TOC for long posts. |
+| `polzomer tune_habr [file]` | Tunes the draft for Habr, adding missing title, annotation, 1–5 hubs, and a nested `<anchor>` TOC for long posts; also recommends format, difficulty level, tags, and target audience. |
 | `polzomer compare <old> <new>` | Compares two revisions and verifies no facts, caveats, or author voice were lost. |
 
 ## Scoring Model (Internal)

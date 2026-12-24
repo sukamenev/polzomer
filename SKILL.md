@@ -50,9 +50,9 @@ draft in the working directory (ask if ambiguous).
 | `polzomer [file]` / `polzomer score [file]` | **Score (`Q/10`).** Compute reading time and `Q` internally, then present a clean, author-friendly report starting with bold **`Q/10`**, human-readable strengths/weak spots (no raw letter dump), core reader takeaway, and concrete cuts. | No |
 | `polzomer review [file]` | **Author Review.** Full author-friendly assessment + concrete section/line recommendations to raise `Q`. If the draft is formatted for Habr and lacks `Хабы:` at the top, warn that the hubs list is missing. | No |
 | `polzomer tune [file]` / `polzomer fix [file]` | **Improve Draft.** Sharpen structure, cut water, AI filler, decorative low-density tables, and unexamined config ballast while preserving the author's voice, facts, numbers, quotes, and working code. Report **`Q/10` before → after**. | Yes (back up first if user rules require backups) |
-| `polzomer habr [file]` | **Habr Pre-Flight Check.** Load [references/habr_hubs.md](./references/habr_hubs.md). Check Habr header (`Название:`, `Хабы:`, `Аннотация:`), cover image, `#`/`##` section hierarchy, links, and `<anchor>` TOC on long drafts; score novelty and reader shift at the specialist bar of `[★]` hubs; apply Profiled-Hub Mismatch penalty if needed; suggest optimal hubs. | No |
+| `polzomer habr [file]` | **Habr Pre-Flight Check.** Load [references/habr_hubs.md](./references/habr_hubs.md). Check Habr header (`Название:`, `Хабы:`, `Аннотация:`), cover image, `#`/`##` section hierarchy, links, and `<anchor>` TOC on long drafts; score novelty and reader shift at the specialist bar of `[★]` hubs; apply Profiled-Hub Mismatch penalty if needed; suggest optimal hubs and publication settings (format, translation flag, difficulty level, tags, target audience). | No |
 | `polzomer hubs [file]` | **Pick Habr Hubs.** Load [references/habr_hubs.md](./references/habr_hubs.md) and select **1 to 5** genuinely matching hubs (fewer than 5 if fewer truly fit — never pad!). Show `[★]` status and output a ready-to-paste `Хабы:` header line. | No |
-| `polzomer tune_habr [file]` / `polzomer tune habr [file]` / `polzomer fix_habr [file]` | **Improve Draft for Habr.** Run `tune` with Habr formatting & `[★]`-hub standards: ensure `Название:`, insert 1–5 matching `Хабы:` if missing, auto-generate `Аннотация:` (with a subtle hook) if missing, warn if cover image is missing, normalize `#`/`##` heading levels, clean links, and auto-generate a nested numbered `<anchor>` Table of Contents for long articles. | Yes (back up first if user rules require backups) |
+| `polzomer tune_habr [file]` / `polzomer tune habr [file]` / `polzomer fix_habr [file]` | **Improve Draft for Habr.** Run `tune` with Habr formatting & `[★]`-hub standards: ensure `Название:`, insert 1–5 matching `Хабы:` if missing, auto-generate `Аннотация:` (with a subtle hook) if missing, warn if cover image is missing, normalize `#`/`##` heading levels, clean links, and auto-generate a nested numbered `<anchor>` Table of Contents for long articles; also recommend format, translation flag, difficulty level, tags, and target audience for the publication form. | Yes (back up first if user rules require backups) |
 | `polzomer compare <old> <new>` | **Compare Revisions.** Compare both versions in plain human terms (`Q/10` before → after) and verify that cutting bloat did not remove essential caveats, reproducible details, numbers, or author voice. | No |
 
 ---
@@ -66,6 +66,7 @@ Authors do **not** want a cryptic wall of single-letter variables (`A = 8, F = 9
 3. **Weak spots & how to raise the score (main focus):** list the 2–5 criteria holding the draft back using **plain human-readable names** in the reply language (e.g. *Обоснованность*, *Новизна*, *Вода и повторы*, *Эргономика*, *Подбор хабов* / *Evidence & rigor*, *Novelty*, *Wasted reading time*, *Ergonomics*), with concrete line/section pointers and exact fixes. Do not pad the output with verbose praise for criteria that are already fine.
 4. **Strengths (1–2 concise bullets):** what already works well and must be preserved when editing.
 5. **Warnings (when applicable):** missing cover image, missing `Хабы:` / `Название:` / `Аннотация:`, missing TOC on long drafts, `Needs verification` / `Требует проверки` tag for brand-new single-case findings, or bad links.
+6. **Habr publication settings (in `habr`, `tune_habr`, and for Habr drafts in `review`):** recommend the exact form values — **Формат публикации** (`Не указан`, `Пост`, `Туториал`, `Аналитика`, `Репортаж`, `Дайджест`, `Интервью`, `FAQ`, `Мнение`, `Обзор`, `Ретроспектива`, `Роадмэп`, `Кейс`, `Переведённый материал`), **Публикация является переводом** (checkbox), **Уровень сложности** (`Не указан`, `Простой`, `Средний`, `Сложный`), **Теги** (5–10 relevant keywords, max 10), **Аудитория** (one primary target audience from the form list below, or `Другое`), and **Хабы** (1–5 matching hubs). Explain each choice in one short line; do not insert form-only fields into the article body unless asked.
 
 *(Only show the raw single-letter formula variables `A, F, N, T, P, E, W, J, H, V, C` if the user explicitly asks to see the math breakdown.)*
 
@@ -260,6 +261,48 @@ Habr mode (`habr`, `hubs`, `tune_habr`) or when `review` detects a Habr draft.
    - ASCII diagrams, directory trees, and code must use fenced code blocks.
    - Flag intrusive top-of-article Telegram channel promos and scattered bold
      words inside prose paragraphs.
+4. **Publication Settings Recommendations (`habr`, `hubs`, `tune_habr`, and Habr drafts in `review`):**
+   - **Format (`Формат публикации`):** choose exactly one allowed form value:
+     `Не указан`, `Пост`, `Туториал`, `Аналитика`, `Репортаж`, `Дайджест`,
+     `Интервью`, `FAQ`, `Мнение`, `Обзор`, `Ретроспектива`, `Роадмэп`, `Кейс`,
+     `Переведённый материал`. Match the draft's actual structure and reader
+     promise: tutorial = reproducible step-by-step instruction; case = concrete
+     problem, solution, and result; review = tool or product assessment;
+     analytics = data-driven analysis; opinion = argued author position;
+     retrospective = lessons from a completed project; FAQ = questions and
+     answers; digest = curated selection; interview = conversation; report =
+     event coverage; roadmap = plans and development path; translated material
+     = translation of external text. If nothing genuinely fits, recommend
+     `Не указан` instead of forcing a format.
+   - **Translation checkbox (`Публикация является переводом`):** recommend
+     checking it only for a translation of another author's material (paired
+     with `Переведённый материал`); leave unchecked for original text.
+   - **Difficulty (`Уровень сложности`):** `Простой` — broad audience,
+     understandable without preparation, simple code or none; `Средний` —
+     basic familiarity with the subject is needed (most specialized-hub
+     articles and technical popular science); `Сложный` — only specialists in
+     the field, narrow technical depth, professional terminology, complex code
+     or math. Recommend `Простой`, `Средний`, `Сложный`, or `Не указан` only
+     when genuinely indeterminate, and briefly justify the choice.
+   - **Tags (`Теги`):** propose 5–10 genuinely relevant keywords (up to 10
+     allowed), specific nouns and technologies the article actually covers; no
+     generic filler, unrelated buzzwords, or duplicates.
+   - **Target audience (`Аудитория`):** recommend exactly one primary audience;
+     Habr allows only one. Choose the group that gains most from the article,
+     not the broadest possible. Exact options by form group:
+     - **Разработка и инженерия:** `Бэкенд`, `Фронтенд`, `Мобильная разработка`,
+       `Геймдев`, `Тестирование`, `AI и ML`, `Промышленная инженерия`;
+     - **Инфраструктура и данные:** `Системное администрирование`,
+       `Информационная безопасность`, `Системный и бизнес-анализ`,
+       `Техническая поддержка`;
+     - **Управление:** `Менеджмент`, `Топ-менеджмент`, `HR`;
+     - **Креатив и продвижение:** `Дизайн`, `Маркетинг и контент`;
+     - **Наука и жизнь:** `Железо и гаджеты`, `DIY`, `Научпоп`, `Здоровье`;
+     - **Другое:** `Другое` (if no group genuinely fits).
+   - **Hubs (`Хабы`):** recommend 1–5 hubs using the hub-selection rules above,
+     consistent with the format, audience, and difficulty level.
+   - Present these as ready-to-use recommendations for the publication form;
+     do not write form-only metadata into the article file unless asked.
 
 ---
 
